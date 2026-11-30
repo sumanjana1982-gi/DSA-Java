@@ -2,7 +2,7 @@ public class binary{
     public static int BS(int a[],int key){
         int start=0;int end=a.length;
         while(start<end){
-             int mid=(start+end)/2;
+             int mid = start + (end - start) / 2;
              if(a[mid]==key){
                 return mid;
              }
